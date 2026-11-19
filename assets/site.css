@@ -28,12 +28,13 @@ a { color: inherit; }
 
 /* top bar */
 .bar { background: var(--green); color: var(--on-green); }
-.bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 18px; }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 60px; gap: 12px; padding-top: 8px; padding-bottom: 8px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 18px; white-space: nowrap; }
 .brand img { width: 32px; height: 32px; border-radius: 8px; }
-.lang { display: flex; gap: 14px; font-size: 14px; }
-.lang a { color: var(--on-green-muted); text-decoration: none; }
-.lang a[aria-current] { color: var(--on-green); }
+.lang { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: 14px; }
+.lang a { color: var(--on-green-muted); text-decoration: none; white-space: nowrap; }
+.lang a:hover { color: var(--on-green); }
+.lang a[aria-current] { color: var(--on-green); font-weight: 600; }
 
 /* hero */
 .hero { background: var(--green); color: var(--on-green); padding: 40px 0 0; overflow: hidden; }
@@ -44,9 +45,10 @@ a { color: inherit; }
 .hero-shot { align-self: end; }
 .hero-shot img { width: 100%; max-width: 440px; margin: 0 auto; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-.btn { display: inline-flex; align-items: center; gap: 10px; background: var(--on-green); color: var(--green-deep); padding: 12px 20px; border-radius: 12px; font-weight: 600; text-decoration: none; font-size: 16px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; background: var(--on-green); color: var(--green-deep); padding: 12px 20px; border-radius: 12px; font-weight: 600; text-decoration: none; font-size: 16px; transition: opacity .15s ease, transform .15s ease; }
+.btn:hover { opacity: .94; transform: translateY(-1px); }
 .btn svg { width: 20px; height: 20px; }
-.btn[aria-disabled="true"] { opacity: .92; cursor: default; }
+.btn[aria-disabled="true"] { opacity: .92; cursor: default; transform: none; }
 .note { font-size: 14px; color: var(--on-green-muted); }
 
 /* sections */
