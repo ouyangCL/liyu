@@ -22,7 +22,7 @@
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.7 var(--sans); }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
 
@@ -68,11 +68,10 @@ h2 { font-family: var(--serif); font-size: clamp(28px, 4vw, 40px); line-height: 
 .feature p { margin: 0; color: var(--muted); font-size: 16px; }
 .feature .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-bottom: 14px; }
 
-.shots { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; }
+.shots { display: flex; align-items: flex-start; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; }
 .shots img, .shots video { flex: none; border-radius: 24px; scroll-snap-align: start; border: 1px solid var(--line); }
 .shots img { width: 260px; }
-.shots video { width: 318px; align-self: flex-start; aspect-ratio: 9 / 16; background: var(--green-deep); }
-.shots:has(video) img { align-self: flex-start; height: auto; }
+.shots video { width: 318px; aspect-ratio: 9 / 16; background: var(--green-deep); }
 
 .faq details { border-top: 1px solid var(--line); padding: 18px 0; }
 .faq details:last-child { border-bottom: 1px solid var(--line); }
