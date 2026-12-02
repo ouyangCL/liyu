@@ -69,7 +69,10 @@ h2 { font-family: var(--serif); font-size: clamp(28px, 4vw, 40px); line-height: 
 .feature .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-bottom: 14px; }
 
 .shots { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; }
-.shots img { width: 260px; flex: none; border-radius: 24px; scroll-snap-align: start; border: 1px solid var(--line); }
+.shots img, .shots video { flex: none; border-radius: 24px; scroll-snap-align: start; border: 1px solid var(--line); }
+.shots img { width: 260px; }
+.shots video { width: 318px; align-self: flex-start; aspect-ratio: 9 / 16; background: var(--green-deep); }
+.shots:has(video) img { align-self: flex-start; height: auto; }
 
 .faq details { border-top: 1px solid var(--line); padding: 18px 0; }
 .faq details:last-child { border-bottom: 1px solid var(--line); }
@@ -102,6 +105,7 @@ footer p { margin: 4px 0; }
   .features { grid-template-columns: 1fr; }
   section { padding: 56px 0; }
   .shots img { width: 210px; }
+  .shots video { width: 257px; }
 }
 
 /* illustration collage (used where no real screenshot fits the language) */
